@@ -22,5 +22,7 @@ Featuring GAIA DR4
 
 ## Taben
 
+[Catalog.compute() now with streaming!](./streaming-compute.ipynb)
+
 # Seeking feedback
 
