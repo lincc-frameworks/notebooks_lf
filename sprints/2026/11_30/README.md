@@ -4,7 +4,7 @@ Featuring GAIA DR4
 
 # Recording
 
-*Remember to record*
+_Remember to record_
 
 ## Melissa
 
@@ -18,6 +18,8 @@ Featuring GAIA DR4
 
 ## Sandro
 
+[New layout for the alert archive](./alert-archive-layout.ipynb)
+
 ## Kostya
 
 ## Taben
@@ -25,4 +27,3 @@ Featuring GAIA DR4
 [Catalog.compute() now with streaming!](./streaming-compute.ipynb)
 
 # Seeking feedback
-
