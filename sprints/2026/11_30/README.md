@@ -11,10 +11,14 @@ _Remember to record_
 ## Sean
 
 ## Doug
-
+[Genesis Milestone 4: Multi-Modal Training](https://github.com/lincc-frameworks/genesis_deliverables/blob/main/phase1/milestone4/milestone4.ipynb)
 ## Heather
 
 ## Olivia
+- PPDB: Initial one-off code + legacy pipeline → new pipeline
+  - NB showing current catalogs (local)
+  - Doc: https://docs.google.com/document/d/1EP0rokeHXz1G2wr0UmcjQSXv9OITa4WP/edit#heading=h.tjgcfcpomgdf
+  - Project board: https://github.com/orgs/astronomy-commons/projects/7/views/43
 
 ## Sandro
 
