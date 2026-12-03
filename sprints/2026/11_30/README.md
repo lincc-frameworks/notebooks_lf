@@ -11,7 +11,7 @@ _Remember to record_
 ## Sean
 
 ## Doug
-
+[Genesis Milestone 4: Multi-Modal Training](https://github.com/lincc-frameworks/genesis_deliverables/blob/main/phase1/milestone4/milestone4.ipynb)
 ## Heather
 
 ## Olivia
