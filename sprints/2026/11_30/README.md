@@ -15,6 +15,10 @@ _Remember to record_
 ## Heather
 
 ## Olivia
+- PPDB: Initial one-off code + legacy pipeline → new pipeline
+  - NB showing current catalogs (local)
+  - Doc: https://docs.google.com/document/d/1EP0rokeHXz1G2wr0UmcjQSXv9OITa4WP/edit#heading=h.tjgcfcpomgdf
+  - Project board: https://github.com/orgs/astronomy-commons/projects/7/views/43
 
 ## Sandro
 
