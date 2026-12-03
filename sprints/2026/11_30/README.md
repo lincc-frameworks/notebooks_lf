@@ -13,6 +13,7 @@ _Remember to record_
 ## Doug
 [Genesis Milestone 4: Multi-Modal Training](https://github.com/lincc-frameworks/genesis_deliverables/blob/main/phase1/milestone4/milestone4.ipynb)
 ## Heather
+[Changes to estimated size; MOC footprint](https://github.com/lincc-frameworks/notebooks_lf/blob/main/sprints/2026/11_30/est_size_and_MOC.ipynb)
 
 ## Olivia
 - PPDB: Initial one-off code + legacy pipeline → new pipeline
