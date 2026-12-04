@@ -4,7 +4,8 @@ Featuring GAIA DR4
 
 # Recording
 
-_Remember to record_
+* Shareable link: https://cmu.zoom.us/rec/share/Mt-9JId_dJWKRyRRWSJ4WptiP9Ak-l5A79gTNWzOzNIWVCTlR-4KJ5pdJL4sE3T7.XHEOU6V4mCNZmRAD
+* Passcode: KYX565Y?
 
 ## Melissa
 
