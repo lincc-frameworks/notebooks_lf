@@ -6,7 +6,7 @@
 
 ## Taben
 
-* [plot_density() in LSDB API](./plot_density.ipynb)
+* [plot_density() in LSDB API](./plot-density.ipynb)
 
 ## Doug
 
