@@ -19,6 +19,8 @@
 
 ## Sandro
 
+Decoding avro alerts (fastavro vs polars)
+
 ## Kostya
 
 ## Melissa
