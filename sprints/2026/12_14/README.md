@@ -13,6 +13,8 @@
 
 ## Sean
 
+* [NestedPandas Test Suite work](./extension_suite_and_series_registry_demo.ipynb)
+
 ## Heather
 
 ## Olivia
