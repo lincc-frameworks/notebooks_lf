@@ -16,6 +16,7 @@
 * [NestedPandas Test Suite work](./extension_suite_and_series_registry_demo.ipynb)
 
 ## Heather
+[Catalog repr text](./cat-repr.ipynb)
 
 ## Olivia
 - https://github.com/astronomy-commons/ppdb-hats/pull/36
