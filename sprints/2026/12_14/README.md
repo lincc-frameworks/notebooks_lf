@@ -2,7 +2,8 @@
 
 # Recording
 
-*Remember to record*
+* Shareable link: https://cmu.zoom.us/rec/share/w5XiUnka53HWNkEySSIyd1HUSuoxzGH8mvuneamM81c2NVFq2yej0T0sTUl7YoeD.lWfIcXAuA_OoQ1U4
+* Passcode: ubw14+^N
 
 ## Taben
 
