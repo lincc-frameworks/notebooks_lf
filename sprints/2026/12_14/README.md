@@ -13,11 +13,17 @@
 
 ## Sean
 
+* [NestedPandas Test Suite work](./extension_suite_and_series_registry_demo.ipynb)
+
 ## Heather
 
 ## Olivia
+- https://github.com/astronomy-commons/ppdb-hats/pull/36
+- https://github.com/astronomy-commons/ppdb-hats/pull/38
 
 ## Sandro
+
+Decoding avro alerts (fastavro vs polars)
 
 ## Kostya
 
