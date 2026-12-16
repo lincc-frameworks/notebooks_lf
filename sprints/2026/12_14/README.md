@@ -28,7 +28,8 @@ Decoding avro alerts (fastavro vs polars)
 
 ## Kostya
 
-## Melissa
-
 # Seeking feedback
 
+## Melissa
+
+[hats#787](https://github.com/astronomy-commons/hats/issues/787) - default column display on summary HTML page: do the suggestions seem reasonable?
