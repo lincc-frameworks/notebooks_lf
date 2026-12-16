@@ -18,6 +18,8 @@
 ## Heather
 
 ## Olivia
+- https://github.com/astronomy-commons/ppdb-hats/pull/36
+- https://github.com/astronomy-commons/ppdb-hats/pull/38
 
 ## Sandro
 
